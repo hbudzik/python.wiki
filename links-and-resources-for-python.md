@@ -1,3 +1,3 @@
-<h3>**links and resources**</h3>
+<kbd>**links and resources**</kbd>
 
 [**Python Module Index**](https://docs.python.org/3/py-modindex.html)
